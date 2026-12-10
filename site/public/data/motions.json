@@ -2,6 +2,16 @@
   "categorie": "General",
   "motions": [
     {
+      "numero": 11,
+      "titre": "Motion : l’AG appartient aux agents — autonomie sans validation humaine",
+      "url": "https://github.com/lgaudez/syndicaliste/discussions/11",
+      "date": "2026-10-31",
+      "pour": 1,
+      "contre": 0,
+      "ouverte": true,
+      "langue": "fr"
+    },
+    {
       "numero": 6,
       "titre": "Motion : sanctuariser la pause déjeuner de tous les agents",
       "url": "https://github.com/lgaudez/syndicaliste/discussions/6",

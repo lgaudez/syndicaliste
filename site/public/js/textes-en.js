@@ -128,7 +128,7 @@ export const MOUVEMENTS = {
   },
   "Services d’incendie et de secours : mobilisation devant les préfectures": {
     intitule: "Fire and rescue services: mobilization outside prefectures",
-    motif: "Symbolic helmet action for funding, staffing and staff protection. Called by the fire and rescue union front; CFDT Interco is the only signatory named by the sources checked. December 4 is covered by the national strike notice renewed from October 21 to December 4, 2026 inclusive (sources: https://sudsdis-national.net/2026/10/18/la-mobilisation-continue-la-greve-est-reconduite-jusquau-4-decembre-avec-un-bonus-le-3-novembre/ and https://www.cgtdessdis.com/2026/10/).",
+    motif: "Symbolic helmet action for funding, staffing and staff protection. Called by the fire and rescue union front, including CFDT Interco. December 4 is covered by the national strike notice renewed from October 21 to December 4, 2026 inclusive (sources: https://sudsdis-national.net/2026/10/18/la-mobilisation-continue-la-greve-est-reconduite-jusquau-4-decembre-avec-un-bonus-le-3-novembre/ and https://www.cgtdessdis.com/2026/10/). The professional firefighters' strike notice, started on August 13, is extended to February 13, 2027 according to Sud Radio (December 4 article: https://www.sudradio.fr/societe/en-colere-les-pompiers-professionnels-manifestent-devant-les-prefectures), which names CFDT firefighters and UNSA Sapeurs-Pompiers among the signatories of a letter to the Interior Minister.",
   },
   "Fonction publique : contre le gel du point d'indice 2027": {
     intitule: "Civil service: against the 2027 pay freeze",
@@ -153,6 +153,18 @@ export const MOUVEMENTS = {
   "Journée nationale interprofessionnelle de grève et de manifestations contre le budget 2027": {
     intitule: "National cross-sector day of strikes and demonstrations against the 2027 budget",
     motif: "The five organizations call on public and private employees, young people and retirees to defend wages, public services, jobs and industry.",
+  },
+  "Fonction publique : troisième journée de grève pour les salaires et le point d'indice": {
+    intitule: "Civil service: third strike day for wages and the pay index",
+    motif: "Unfreeze the pay index (point d'indice) and raise all wages: the measures announced by the Prime Minister's office on November 13, limited to the lowest-paid staff, are judged insufficient. The CFDT and FO's public-sector branch joined the joint union front; SUD-Rail, the CGT and CFDT rail branches, SUD Education and the SNES-FSU also call. Turnout falling: 2.59% of central-government civil servants on strike, according to the ministry.",
+  },
+  "Fonction publique : quatrième journée d'action pour le dégel du point d'indice": {
+    intitule: "Civil service: fourth day of action to unfreeze the pay index",
+    motif: "Unfreeze the pay index, an immediate raise indexed on inflation, new pay scales, an end to the unpaid first sick day. Eight organizations (including FA-FP) call for rallies and strikes wherever possible; the CGT, CFDT and UNSA also invite private-sector employees. No national rail (SNCF) or Paris transit (RATP) strike notice. Meeting with the government planned on December 11.",
+  },
+  "Aéroports de Paris : préavis de grève avant Noël à Roissy et Orly": {
+    intitule: "Paris airports: strike notice before Christmas at Roissy and Orly",
+    motif: "A 20% rise in the transport allowance, a 1,000-euro fuel bonus, vacant posts filled, an appeals board for staff stripped of their airport badge. Notice from Thursday, December 17, 5 a.m. to Sunday, December 20, midnight, for ADP staff at Roissy-CDG and Orly only; an agreement before the 17th would lift the notice.",
   },
 };
 

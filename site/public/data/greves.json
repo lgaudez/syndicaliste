@@ -1,5 +1,5 @@
 {
-  "maj": "2026-10-28",
+  "maj": "2026-12-10",
   "_note": "Calendrier embarqué. La pointeuse le fusionne avec https://syndicaliste.gaudeztechlab.com/api/greves.json quand le réseau répond. Ajoutez un mouvement par PR.",
   "mouvements": [
     {
@@ -120,6 +120,29 @@
       "verification": "2026-10-28"
     },
     {
+      "debut": "2026-11-17",
+      "fin": "2026-11-17",
+      "intitule": "Fonction publique : troisième journée de grève pour les salaires et le point d'indice",
+      "interpro": false,
+      "secteurs": [
+        "fonction-publique",
+        "education",
+        "transport"
+      ],
+      "appelants": [
+        "cgt",
+        "unsa",
+        "fsu",
+        "sud",
+        "cfe-cgc",
+        "fo",
+        "cfdt"
+      ],
+      "motif": "Dégel du point d'indice et hausse générale des salaires : les mesures annoncées à Matignon le 13 novembre, limitées aux agents les plus modestes, sont jugées insuffisantes. La CFDT et la branche publique de FO se sont jointes à l'intersyndicale ; SUD-Rail et les branches CGT et CFDT des cheminots, SUD Éducation et le SNES-FSU appellent aussi. Participation en recul : 2,59 % de grévistes dans la fonction publique d'État selon le ministère.",
+      "source": "https://www.24matins.fr/greve-du-17-novembre-qui-se-mobilise-et-ce-qui-se-joue-mardi-1424253",
+      "verification": "2026-12-10"
+    },
+    {
       "debut": "2026-11-19",
       "fin": "2026-11-19",
       "intitule": "Retraités cheminots : manifestation nationale à Paris",
@@ -139,6 +162,27 @@
       "greve": false
     },
     {
+      "debut": "2026-12-01",
+      "fin": "2026-12-01",
+      "intitule": "Fonction publique : quatrième journée d'action pour le dégel du point d'indice",
+      "interpro": false,
+      "secteurs": [
+        "fonction-publique"
+      ],
+      "appelants": [
+        "cgt",
+        "fo",
+        "cfdt",
+        "unsa",
+        "fsu",
+        "sud",
+        "cfe-cgc"
+      ],
+      "motif": "Dégel du point d'indice, hausse immédiate et indexation sur l'inflation, refonte des grilles, fin du jour de carence. Huit organisations (dont FA-FP) appellent à des rassemblements et grèves partout où c'est possible ; la CGT, la CFDT et l'UNSA invitent aussi les salariés du privé. Aucun préavis national SNCF ou RATP. Rendez-vous avec le gouvernement prévu le 11 décembre.",
+      "source": "https://actu.orange.fr/france/l-intersyndicale-de-la-fonction-publique-lance-un-nouvel-appel-a-la-greve-pour-le-mardi-1er-decembre-l-express-via-6medias-CNT000002tPHEl.html",
+      "verification": "2026-12-10"
+    },
+    {
       "debut": "2026-12-04",
       "fin": "2026-12-04",
       "intitule": "Services d’incendie et de secours : mobilisation devant les préfectures",
@@ -147,11 +191,29 @@
         "fonction-publique"
       ],
       "appelants": [
-        "cfdt"
+        "cfdt",
+        "unsa"
       ],
-      "motif": "Dépose symbolique des casques devant les préfectures pour le financement des secours, les effectifs et la protection des personnels. Appel de l’intersyndicale des SIS ; la CFDT Interco est la seule signataire nommée par les sources consultées. Le 4 décembre est couvert par le préavis national de grève reconduit du 21 octobre au 4 décembre 2026 inclus (sources : https://sudsdis-national.net/2026/10/18/la-mobilisation-continue-la-greve-est-reconduite-jusquau-4-decembre-avec-un-bonus-le-3-novembre/ et https://www.cgtdessdis.com/2026/10/).",
+      "motif": "Dépose symbolique des casques devant les préfectures pour le financement des secours, les effectifs et la protection des personnels. Appel de l’intersyndicale des SIS, dont la CFDT Interco. Le 4 décembre est couvert par le préavis national de grève reconduit du 21 octobre au 4 décembre 2026 inclus (sources : https://sudsdis-national.net/2026/10/18/la-mobilisation-continue-la-greve-est-reconduite-jusquau-4-decembre-avec-un-bonus-le-3-novembre/ et https://www.cgtdessdis.com/2026/10/). Le préavis des sapeurs-pompiers professionnels, entamé le 13 août, est prolongé jusqu'au 13 février 2027 selon Sud Radio (article du 4 décembre : https://www.sudradio.fr/societe/en-colere-les-pompiers-professionnels-manifestent-devant-les-prefectures), qui nomme la CFDT pompiers et l'Unsa Sapeurs-Pompiers parmi les signataires d'un courrier au ministre de l'Intérieur.",
       "source": "https://www.cfdtsdis.fr/securite-civile-mobilisation-intersyndicale-4-decembre-2026/",
-      "verification": "2026-10-28",
+      "verification": "2026-12-10",
+      "sectoriel": true
+    },
+    {
+      "debut": "2026-12-17",
+      "fin": "2026-12-20",
+      "intitule": "Aéroports de Paris : préavis de grève avant Noël à Roissy et Orly",
+      "interpro": false,
+      "secteurs": [
+        "transport"
+      ],
+      "appelants": [
+        "cgt",
+        "fo"
+      ],
+      "motif": "Hausse de 20 % de l'indemnité de transport, prime carburant de 1 000 euros, postes vacants pourvus, commission de recours pour les agents privés de badge. Préavis du jeudi 17 décembre 5 h au dimanche 20 décembre minuit, personnel d'ADP à Roissy-CDG et Orly seulement ; un accord avant le 17 lèverait le préavis.",
+      "source": "https://www.air-journal.fr/2026-11-29-aeroports-de-paris-cgt-et-fo-deposent-un-preavis-de-greve-du-17-au-20-decembre-avant-noel-5279404.html",
+      "verification": "2026-12-10",
       "sectoriel": true
     }
   ]
