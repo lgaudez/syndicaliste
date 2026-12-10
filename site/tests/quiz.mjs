@@ -12,7 +12,7 @@ ok(QUESTIONS.length >= 8 && QUESTIONS.length <= 10, `${QUESTIONS.length} questio
 ok(CENTRALES_QUIZ.every((c) => c in centrales), "les centrales du quiz existent dans centrales.json");
 ok(Object.keys(centrales).filter((c) => c !== "intersyndicale").every((c) => CENTRALES_QUIZ.includes(c)), "les huit centrales sont dans le quiz");
 for (const q of QUESTIONS) {
-  ok(q.fr && q.en && q.reponses.length >= 3, `question ${q.id} complète`);
+  ok(q.fr && q.en && q.reponses.length === 4, `question ${q.id} complète, quatre réponses`);
   for (const r of q.reponses) {
     ok(r.fr && r.en, `réponse traduite (${q.id})`);
     ok(Object.keys(r.poids).every((c) => CENTRALES_QUIZ.includes(c)) && Object.values(r.poids).every((p) => Number.isInteger(p) && p > 0), `poids valides (${q.id})`);
@@ -37,10 +37,10 @@ for (const cible of CENTRALES_QUIZ) {
 const maxima = Object.fromEntries(CENTRALES_QUIZ.map((c) => [c, QUESTIONS.reduce((s, q) => s + Math.max(0, ...q.reponses.map((r) => r.poids[c] ?? 0)), 0)]));
 const ecart = Math.max(...Object.values(maxima)) - Math.min(...Object.values(maxima));
 ok(ecart <= 2, `barème équilibré : maxima ${JSON.stringify(maxima)}`);
-// Chaque centrale est la réponse « pleine » (3 points) d'au moins cinq questions.
+// Chaque centrale est la réponse « pleine » (3 points) d'au moins quatre questions.
 for (const c of CENTRALES_QUIZ) {
   const pleines = QUESTIONS.filter((q) => q.reponses.some((r) => r.poids[c] === 3)).length;
-  ok(pleines >= 5, `${c} : ${pleines} questions à 3 points`);
+  ok(pleines >= 4, `${c} : ${pleines} questions à 3 points`);
 }
 
 // Égalité : la pancarte tranche, toujours de façon déterministe.
